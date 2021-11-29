@@ -1,0 +1,1 @@
+To set up the project you can follow the instructions on the [Drogon Wiki](https://github.com/drogonframework/drogon/wiki/ENG-02-Installation).
