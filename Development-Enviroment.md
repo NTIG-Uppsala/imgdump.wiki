@@ -33,13 +33,10 @@ Please note this file may be subject to change.
 |Operation system|Version|
 |---|---|
 |Microsoft Windows 10 using WSL(Ubuntu 20.04)|10.0.19043|
-|Microsoft Windows 10 using WSL(Ubuntu 20.04)|10.0.19043|
+|Linux x64(Garuda Linux x86_64)|5.10.82-1-lts|
 
 # Target platform
 
 |Name|Verision|
 |---|---|
-|Rasberry Pi OS|x64|
-|Linux kernal (Buster)|5.10.17|
-|GNU Compiler Collection|8.3|
-|Advanced Package Tool|1.8.2.3|
+
