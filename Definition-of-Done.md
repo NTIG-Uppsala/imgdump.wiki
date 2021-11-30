@@ -1,5 +1,4 @@
-## Definition of Done
-### IMG Dump
+# Definition of Done
 
 * Minst 1 annan person ska kolla igenom kod och godkänna den.  
 * Relevanta tester måste lyckas.  
