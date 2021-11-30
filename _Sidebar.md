@@ -1,8 +1,9 @@
 ### **Setup**:
-> [1. Setting up the project](https://github.com/NTIG-Uppsala/imgdump/wiki/1.-Setting-up-the-project)
->
-> [2. Building Project](https://github.com/NTIG-Uppsala/imgdump/wiki/2.-Building-Project)
+>[1. Setting up the project](https://github.com/NTIG-Uppsala/imgdump/wiki/1.-Setting-up-the-project)<br>
+>[2. Building Project](https://github.com/NTIG-Uppsala/imgdump/wiki/2.-Building-Project)
 
+
+***
 
 ### **Documents**:
 > [Definition of Done](https://github.com/NTIG-Uppsala/imgdump/wiki/Definition-of-Done)
