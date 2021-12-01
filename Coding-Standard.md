@@ -2,15 +2,15 @@
 
 ## C++
 
-#### Naming scheme
+### Naming scheme
 
 variablesLikeThis
 FunctionsLikeThis()
 ClassesLikeThis
 
-#### Backets
+### Backets
 
-##### Function, overloads and classes
+#### Function, overloads and classes
 
 {} on next row
 
@@ -32,7 +32,7 @@ Fred operator+ (const Fred& a, const Fred& b)
 }
 ```
 
-##### Multiline if statements / for loops
+#### Multiline if statements / for loops
 
 ex
 
@@ -47,12 +47,13 @@ for (auto example : cheatSheet) {
 ```
 
 
-##### Use Const as default
+### Use Const as default
 
 Const correctness is important.
 
 
-##### Avoid enum and use enum class
+### Avoid enum and use enum class
+
 More safety is always good
 
 
