@@ -37,7 +37,7 @@ Please note this file may be subject to change.
 
 # Target platform
 
-|Name|Verision|
+|Name|Version|
 |---|---|
 |Linux|4.18.0-305.el8.x86_64 x86_64 GNU/Linux|
 
