@@ -1,6 +1,6 @@
 # IDE
 
-### Microsoft Visual Studio Code(Windows)
+### Microsoft Visual Studio Code (Windows)
 
 |Name |Version|
 |---	|---	|
@@ -13,7 +13,7 @@
 |V8|9.1.269.39-electron.0|
 |OS|Windows_NT x64 10.0.19042|
 
-### OSS Code(Linux)
+### OSS Code (Linux)
 
 |Name |Version|
 |---	|---	|
@@ -26,14 +26,14 @@
 |V8|9.1.269.39-electron.0|
 |OS|Linux x64 5.10.82-1-lts|
 
-# Development operating system
+# Development Operating System
 
-|Operation system|Version|
+|Operation System|Version|
 |---|---|
-|Microsoft Windows 10 using WSL(Ubuntu 20.04)|10.0.19043|
-|Linux x64(Garuda Linux x86_64)|5.10.82-1-lts|
+|Microsoft Windows 10 using WSL (Ubuntu 20.04)|10.0.19043|
+|Linux x64 (Garuda Linux x86_64)|5.10.82-1-lts|
 
-# Target platform
+# Target Platform
 
 |Name|Version|
 |---|---|
