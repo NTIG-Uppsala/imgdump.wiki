@@ -4,13 +4,13 @@
 
 ### Naming scheme
 
-variablesLikeThis
-FunctionsLikeThis()
-ClassesLikeThis
+variablesLikeThis<br>
+FunctionsLikeThis()<br>
+ClassesLikeThis<br>
 
-### Backets
+### Brackets
 
-#### Function, overloads and classes
+#### Functions, overloads and classes
 
 {} on next row
 
