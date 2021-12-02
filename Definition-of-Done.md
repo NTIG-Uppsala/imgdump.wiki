@@ -6,4 +6,4 @@
 * Koden ska vara uppladdad till Github.  
 * Koden ska vara kommenterad vid behov.  
 * Håll koden konsekvent.  
-* Dokumentation/Kommentarer ska vara rättstavade innan uppladdningen.  
+* Dokumentation/kommentarer ska vara rättstavade innan uppladdningen.  
