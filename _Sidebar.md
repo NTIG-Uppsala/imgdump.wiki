@@ -7,6 +7,6 @@
 
 ### **Documents**:
 > [Definition of Done](https://github.com/NTIG-Uppsala/imgdump/wiki/Definition-of-Done)<br>
-> [Development Enviroment](https://github.com/NTIG-Uppsala/imgdump/wiki/Development-Enviroment)<br>
+> [Development Environment](https://github.com/NTIG-Uppsala/imgdump/wiki/Development-Environment)<br>
 > [Coding Standard](https://github.com/NTIG-Uppsala/imgdump/wiki/Coding-Standard)
 
