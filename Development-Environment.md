@@ -1,5 +1,3 @@
-Please note this file may be subject to change.
-
 # IDE
 
 ### Microsoft Visual Studio Code(Windows)
