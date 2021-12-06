@@ -2,7 +2,7 @@
 ### **Setup**
 >[1. Setting up the project](https://github.com/NTIG-Uppsala/imgdump/wiki/1.-Setting-up-the-project)<br>
 >[2. Building Project](https://github.com/NTIG-Uppsala/imgdump/wiki/2.-Building-Project)<br>
->[3. Setting up tests](https://github.com/NTIG-Uppsala/imgdump/wiki/3.-Setting-up-tests)
+>[3. Setting up tests](https://github.com/NTIG-Uppsala/imgdump/wiki/3.-Setting-up-tests)<br>
 >[4. Adding new tests](https://github.com/NTIG-Uppsala/imgdump/wiki/4.-Adding-new-tests)
 ***
 
