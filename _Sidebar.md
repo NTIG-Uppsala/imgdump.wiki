@@ -5,6 +5,7 @@
 >[3. Setting up tests](https://github.com/NTIG-Uppsala/imgdump/wiki/3.-Setting-up-tests)<br>
 >[4. Adding new tests](https://github.com/NTIG-Uppsala/imgdump/wiki/4.-Adding-new-tests)<br>
 >[5. Making changes to API](https://github.com/NTIG-Uppsala/imgdump/wiki/5.-Making-changes-to-API)
+>[6. phpMyAdmin documentation](https://github.com/NTIG-Uppsala/imgdump/wiki/6.-phpMyAdmin-documentation)
 ***
 
 ### **Documents**
