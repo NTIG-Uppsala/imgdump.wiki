@@ -1,1 +1,1 @@
-Written by Mikael Bohlin Liljekvist and Sebastian Clavensjö
+Written by Mikael Bohlin Liljekvist, Sebastian Clavensjö, Pontus Forsmark, and Viktor Isenborg.
